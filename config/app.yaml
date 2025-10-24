@@ -1,0 +1,20 @@
+development:
+  name: "venustre"
+  description: "description of venustre"
+  time_zone: "America/Fortaleza"
+  debug: false
+  address: ":8080"
+
+test:
+  name: "venustre"
+  description: "description of venustre"
+  time_zone: "America/Fortaleza"
+  debug: false
+  address: ":8080"
+
+production:
+  name: "venustre"
+  description: "description of venustre"
+  time_zone: "America/Fortaleza"
+  debug: false
+  address: ":8080"
